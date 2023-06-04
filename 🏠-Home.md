@@ -41,6 +41,3 @@ WINDOWS DYNAMICA - coming soon!!!
 * Sheik Shafi Ur Rehman - Co-founder and a chief marketer
 * Bragadeesh Ramesh - A co-founder associate and designer/assister
 * Kavesh .M.P. - Associate designer and marketer
-
-***
-Copyright © 2022-23 [Ripenos](https://ripenos.github.io/) | All Rights Reserved | rgos.official@gmail.com
