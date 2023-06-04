@@ -1,0 +1,1 @@
+Copyright © 2022-23 [Ripenos](https://ripenos.github.io/) | All Rights Reserved | rgos.official@gmail.com
