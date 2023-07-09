@@ -15,7 +15,7 @@
 
 ### Why RGOS
 > At all times, something or the other would make you feel to have a change, something new, and quite flexy! Who knows that your own mobile can get boring after some time or your computer can be cluttered and irritating to watch; maybe launchers in Android, Customization tools in your pc can fix it but not the entire environment, isn't it? And addon to that, unless you are ready to purchase or install apps for an ecosystem it's tough to relate on a daily marathon AKA life! But **browsers** are a God gifted, prebuilt backbone for all of us that makes our any work exquisite! Why not something, on your browsers can fix this issue, **RGOS has covered all these**...Unless you don't close your OS browser >)<, a new world, a cross platform, a new flex, a new etc. 
- with multiple options to choose, such that your taste buds satisfied!
+ with multiple options to choose, such that your taste buds are satisfied!
 
 ### RGOS' specialties
  1. **Responsive:** Where you can log in in your laptop, tablet or in your phone, Just an internet and a browser are your Necessities.
