@@ -18,7 +18,7 @@
  with multiple options to choose, such that your taste buds are satisfied!
 
 ### RGOS' specialties
- 1. **Responsive:** Where you can log in in your laptop, tablet or in your phone, Just an internet and a browser are your Necessities.
+ 1. **Responsive:** Where you can login into your laptop, tablet or in your phone, Just a stable internet and a browser are your Necessities.
 
  2. **Immersive:** Where your experience with a desktop/Mobile is full filled in your browsers!
 
