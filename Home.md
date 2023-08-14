@@ -1,7 +1,7 @@
 <img align="right" width="100" height="100" src="https://raw.githubusercontent.com/ripenos/ripenos.github.io/main/Ripenos/Assets/General/ripenOs.png">
 
  # Feel New like something Ripen 🥭
-### You have arrived at the wiki of **RGOS**, where the complex family is simplified to make even a 3-year-old kid to understand!!
+### You have arrived at the wiki of **RGOS**, where the complex family is simplified to make even a young kid to understand!!
 
 ## Context:
 1. What is RGOS
